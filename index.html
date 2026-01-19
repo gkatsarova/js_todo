@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS TODO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>To Do List</h1>
+      
+      <form id="todo-form">
+        <input type="text" id="todo-input" placeholder="Add a task..." required />
+        <button type="submit" id="add-btn">Add</button>
+      </form>
+
+      <div class="stats" id="stats">
+        <span>All <b id="total-count">0</b></span>
+        <span>Active <b id="active-count">0</b></span>
+        <span>Completed <b id="completed-count">0</b></span>
+      </div>
+
+      <ul id="todo-list"></ul>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
